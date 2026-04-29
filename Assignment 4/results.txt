@@ -1,0 +1,7 @@
+Run 1: python analysis.py 5
+Input: 5
+Squared: 25
+
+Run 2: python analysis.py 12
+Input: 12
+Squared: 144
