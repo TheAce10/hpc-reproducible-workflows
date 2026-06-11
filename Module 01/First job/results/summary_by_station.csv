@@ -1,0 +1,4 @@
+station_name,days_recorded,avg_max_temp,avg_min_temp,hottest_day,coldest_day,total_precip_mm,avg_wind_kmh,avg_humidity_pct
+Boston Logan,40,9.7,4.38,23.4,-11.3,173.8,17.87,72.88
+Chicago OHare,40,10.19,4.51,25.8,-15.3,154.4,20.18,72.3
+Los Angeles LAX,40,22.88,14.48,29.2,8.2,129.8,11.13,57.05
