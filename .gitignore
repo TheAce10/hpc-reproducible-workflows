@@ -1,0 +1,30 @@
+# NeuroScan project — has its own repo (github.com/TheAce10/NeuroScan)
+Project/
+
+# Claude Code local data
+.claude/
+
+# Secrets / credentials
+credentials/
+.env
+.env.*
+*.key
+*_token*
+*_secret*
+.kaggle/
+kaggle.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
